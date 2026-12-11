@@ -25,5 +25,7 @@ Aplicación web desarrollada para la asignatura de **Programación Web** (UABCS)
 4. Accede desde el navegador a la URL local o pública.
 
 ## Cuentas de prueba
-- **Administrador:** `admin@orbiter.com`
+- **Administrador:** `admin@gmail.com`
+- contraseña: `12345678`
 - **Cliente:** `marta.habla@orbiter.com`
+- o puede registrar una cuenta 
